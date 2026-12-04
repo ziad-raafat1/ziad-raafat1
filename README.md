@@ -18,7 +18,13 @@ I am a Computer Science student in my second year. I want to become a software e
 
 ## Certificates
 
-I have certificates from my courses. You can see them in my portfolio.
+- Exploring Artificial Intelligence (IBM SkillsBuild)
+- Introduction to Data Science (Cisco Networking Academy)
+- Introduction to Modern AI (Cisco)
+- Introduction to Cybersecurity (Cisco)
+- Digital Safety and Security Awareness (Cisco)
+- Introduction to IoT and Digital Transformation (Cisco)
+- IC3 Course (Training Unit)
 
 ## Links
 
