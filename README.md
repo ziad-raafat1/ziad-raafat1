@@ -1,3 +1,5 @@
+<p align="center"><img src="1-image-40fcf222.jpg" alt="Ziad Raafat" width="260"></p>
+
 # Hi, I'm Ziad Raafat 👋
 
 I am a Computer Science student in my second year. I want to become a software engineer. Right now I am learning AI and machine learning.
