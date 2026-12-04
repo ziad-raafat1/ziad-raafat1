@@ -1,0 +1,26 @@
+# Hi, I'm Ziad Raafat 👋
+
+I am a Computer Science student in my second year. I want to become a software engineer. Right now I am learning AI and machine learning.
+
+## Skills
+
+- **Languages:** C++, Java, Python
+- **Web:** HTML, CSS, JavaScript
+- **Concepts:** Object-oriented programming (OOP)
+- **Tools:** Git and GitHub
+- **Learning:** AI / machine learning with scikit-learn
+
+## Projects
+
+- [cpp-bank-system](https://github.com/ziad-raafat1/cpp-bank-system) - a console bank app in C++ with classes, inheritance and file saving.
+- [student-score-predictor](https://github.com/ziad-raafat1/student-score-predictor) - a small Python machine learning project that predicts a student's score.
+- [ziad-portfolio](https://github.com/ziad-raafat1/ziad-portfolio) - my portfolio website, built with plain HTML, CSS and JavaScript. Live: https://ziad-raafat1.github.io/ziad-portfolio/
+
+## Certificates
+
+I have certificates from my courses. You can see them in my portfolio.
+
+## Links
+
+- Portfolio: https://ziad-raafat1.github.io/ziad-portfolio/
+- LinkedIn: https://www.linkedin.com/in/ziad-raafat-ab31203b4
